@@ -20,7 +20,6 @@ We are a tech community at Bugema University. We learn together, share ideas and
 - Discuss challenges and solutions openly
 - Help members grow their technical skills
  
- 
 ## Tech Stack
  
 <table>
@@ -50,8 +49,4 @@ We are a tech community at Bugema University. We learn together, share ideas and
   </a>
   <br />
   <a href="https://discord.gg/zztVcqCwZ"><b>Join our Discord server</b></a>
-</p>
- 
- 
-[![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/zztVcqCwZ)
- 
+</p> 
